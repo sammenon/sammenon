@@ -4,7 +4,8 @@
 **sammenon/sammenon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
-
+I am a techie who finds refuge in drawing and painting. I primarily use watercolor on canvas and some mixed medium. Most of my art work is inspired by the ancient Indian folklore
+I love to paint nature and urban scenes. I am trying to expand tp more urban scenes. 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
